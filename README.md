@@ -232,6 +232,11 @@ format:
   - Key: advantage-weighted matching, diffusion RL, score/flow matching alignment, lower-variance policy gradients
   - ExpEnv: GenEval, OCR, and PickScore benchmarks on Stable Diffusion 3.5 Medium and FLUX
 
+- [Can K Heads Explore Better Than One in Online Reinforcement Learning?](https://openreview.net/forum?id=l4bLv71FaG)
+  - Abhishek Jha, Satyapragnya Kar, Kishlay Kumar, Stephanie Milani, Rajesh Ranganath
+  - Key: ensemble exploration for diffusion and flow-matching policies, per-head Q-networks, denoising-trajectory disagreement bonus, ICML 2026 DEMO Workshop
+  - ExpEnv: MuJoCo locomotion benchmarks
+
 ### ICLR 2026
 
 - [Exploratory Diffusion Model for Unsupervised Reinforcement Learning](https://openreview.net/forum?id=k0Kb1ynFbt)
